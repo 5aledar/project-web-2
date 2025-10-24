@@ -1,8 +1,8 @@
 :root {
   --bg: #ffffff;
-  --text: #212529;
+  --text: #212926;
   --card: #fff;
-  --muted: #6c757d;
+  --muted: #6c7d76;
 }
 
 body.light-mode {
@@ -11,9 +11,9 @@ body.light-mode {
 }
 
 body.dark-mode {
-  --bg: #0f1720;
+  --bg: #143941;
   --text: #e6eef6;
-  --card: #0b1220;
+  --card: #0b1c20;
   --muted: #98a0ad;
   background: var(--bg);
   color: var(--text);
@@ -32,7 +32,7 @@ body.dark-mode {
 }
 
 .hero {
-  background: linear-gradient(120deg, rgba(0, 123, 255, 0.12), rgba(255, 193, 7, 0.08));
+  background: linear-gradient(120deg, rgba(0, 255, 136, 0.12), rgba(255, 65, 7, 0.08));
   padding: 80px 0;
 }
 
@@ -141,7 +141,7 @@ body.dark-mode .footer-bottom {
 
 
 .about-hero {
-  background: linear-gradient(120deg, rgba(0, 123, 255, 0.12), rgba(255, 193, 7, 0.08));
+  background: linear-gradient(120deg, rgba(0, 255, 136, 0.12), rgba(255, 7, 7, 0.08));
   padding: 80px 0 60px;
   text-align: center;
 }
@@ -189,7 +189,7 @@ body.dark-mode .footer-bottom {
 
 
 .contact-hero {
-  background: linear-gradient(120deg, rgba(0, 123, 255, 0.12), rgba(255, 193, 7, 0.08));
+  background: linear-gradient(120deg, rgba(0, 255, 98, 0.12), rgba(255, 7, 7, 0.08));
 }
 
 .contact-section .card {
@@ -223,7 +223,7 @@ body.dark-mode .footer-bottom {
 
 
 .achievements {
-  background: linear-gradient(120deg, rgba(0, 123, 255, 0.05), rgba(255, 193, 7, 0.08));
+  background: linear-gradient(120deg, rgba(0, 123, 255, 0.05), rgba(255, 7, 7, 0.08));
 }
 
 .achievements .card-hover {

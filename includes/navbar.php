@@ -1,7 +1,7 @@
 <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
     <div class="container">
         <a class="navbar-brand d-flex align-items-center" href="index.php">
-            <img src="assets/img/logo.svg" alt="logo" style="height:45px; margin-inline-end:8px;">
+            <img src="assets/img/logo.png" alt="logo" style="height:45px; margin-inline-end:8px;">
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
@@ -25,7 +25,7 @@
                     <i id="themeIcon" class="fa-regular fa-moon"></i>
                 </button>
 
-                <a href="admin/login.php" class="btn btn-secondary btn-sm px-3">
+                <a href="admin/login.php" class="btn btn-secondary  btn-sm px-3">
                     <?php echo htmlspecialchars($lang['nav_login']); ?>
                 </a>
             </div>

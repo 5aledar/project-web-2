@@ -12,7 +12,7 @@ body {
 /* ====== Sidebar ====== */
 .sidebar {
   width: 250px;
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background: linear-gradient(135deg, #11cb43, #fc2525);
   color: white;
   display: flex;
   flex-direction: column;
@@ -117,7 +117,7 @@ body {
 
 .event-card h5 {
   font-weight: bold;
-  color: #2575fc;
+  color: #33fc25;
 }
 
 .event-card p {
@@ -149,7 +149,7 @@ body {
 }
 
 table thead {
-  background: #2575fc;
+  background: #25fc37;
   color: #fff;
 }
 
@@ -181,12 +181,12 @@ table td {
 }
 
 .form-control:focus {
-  border-color: #2575fc;
+  border-color: #33fc25;
   box-shadow: 0 0 6px rgba(37, 117, 252, 0.3);
 }
 
 .btn-gradient {
-  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background: linear-gradient(135deg, #11cb2d, #fc2525);
   border: none;
   color: #fff;
   font-weight: 600;
@@ -242,7 +242,7 @@ table td {
     position: fixed;
     top: 20px;
     right: 20px;
-    background: #2575fc;
+    background: #25fc4c;
     color: #fff;
     border: none;
     border-radius: 8px;

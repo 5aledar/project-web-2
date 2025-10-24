@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
   <style>
     body {
-      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      background: linear-gradient(135deg, #1dcb11ff, #fc2525ff);
       font-family: 'Tajawal', sans-serif;
       height: 100vh;
       display: flex;
@@ -74,12 +74,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 
     .form-control:focus {
-      border-color: #2575fc;
-      box-shadow: 0 0 6px rgba(37, 117, 252, 0.4);
+      border-color: #1dcb11ff;
+      box-shadow: 0 0 6px rgba(37, 252, 116, 0.4);
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      background: linear-gradient(135deg, #1dcb11ff, #fc2525ff);
       border: none;
       border-radius: 10px;
       transition: 0.3s ease;
@@ -107,7 +107,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     .logo i {
       font-size: 2.5rem;
-      color: #2575fc;
+      color: #1dcb11ff;
     }
   </style>
 </head>
