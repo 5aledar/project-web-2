@@ -54,6 +54,8 @@ $cat_result = $conn->query($cat_sql);
         <div class="col-lg-6" data-aos="fade-right">
           <h1 class="display-5 fw-bold"><?php echo htmlspecialchars($lang['title']); ?></h1>
           <p class="lead"><?php echo htmlspecialchars($lang['subtitle']); ?></p>
+          <p class="lead">خالد عبد السلام khaled_203913</p>
+          <p class="lead">علاء اورفلي alaa_260596</p>
           <a href="events.php" class="btn btn-secondary btn-lg"><?php echo htmlspecialchars($lang['cta']); ?></a>
         </div>
         <div class="col-lg-6 text-center" data-aos="fade-left">
